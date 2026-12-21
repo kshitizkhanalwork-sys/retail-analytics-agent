@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.sessions.json
+.home/
+keys/
+.decisions.jsonl
+.chats/
+
+# Local notes and course material
+README_*.md
+readme/
+WALKTHROUGH.md
+content/
+content_md/
